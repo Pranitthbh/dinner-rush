@@ -4,6 +4,8 @@ A 3D restaurant-management game made in Unity. You run the front of house: take 
 
 Made as a group project for the AI for Games module at the University of Limerick (2026-27).
 
+![Dinner Rush gameplay: customers arriving and ordering while the waiters, chef and health inspector move around the restaurant](docs/demo.gif)
+
 ## How to play
 
 You get five nights of two minutes each. The restaurant starts on 5 stars, and you need more than 3 stars at the end of a night to stay open. Happy customers raise the rating. Slow service, complaints, customers who walk out and problems the health inspector spots all lower it. If the rating drops to 1 star at any point, the inspector closes the restaurant and the game ends.
