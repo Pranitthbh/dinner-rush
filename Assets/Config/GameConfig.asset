@@ -1,0 +1,93 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: af19a8e36d29e4815b5b8998c770105a, type: 3}
+  m_Name: GameConfig
+  m_EditorClassIdentifier: Assembly-CSharp::DinnerRush.GameConfig
+  nightLengthSeconds: 120
+  nights:
+  - customerSpawnInterval: 13
+    maxCustomers: 3
+    patienceSeconds: 90
+    ratPackInterval: 40
+    ratPackSize: 2
+  - customerSpawnInterval: 11
+    maxCustomers: 4
+    patienceSeconds: 85
+    ratPackInterval: 36
+    ratPackSize: 2
+  - customerSpawnInterval: 9.5
+    maxCustomers: 5
+    patienceSeconds: 80
+    ratPackInterval: 32
+    ratPackSize: 3
+  - customerSpawnInterval: 8
+    maxCustomers: 6
+    patienceSeconds: 75
+    ratPackInterval: 28
+    ratPackSize: 3
+  - customerSpawnInterval: 7
+    maxCustomers: 6
+    patienceSeconds: 70
+    ratPackInterval: 24
+    ratPackSize: 4
+  meals:
+  - type: 0
+    displayName: Burger
+    cookTime: 5
+    price: 12
+    platePrefab: {fileID: 3882283492072825209, guid: 051752ad8e4264178a61d79fb157c8b3, type: 3}
+    ingredientPrefab: {fileID: 3261355207799948832, guid: 99063c78970a44f4b8c9d2bf2b25e650, type: 3}
+    icon: {fileID: 21300000, guid: bc1cb3357a0144a199fbb6145575165c, type: 3}
+  - type: 1
+    displayName: Pizza
+    cookTime: 8
+    price: 18
+    platePrefab: {fileID: 7869114721503498038, guid: b7882401dda724be7b24306e19b24427, type: 3}
+    ingredientPrefab: {fileID: 6865812927476734207, guid: d6dc28578c003404a840d4ddcc313721, type: 3}
+    icon: {fileID: 21300000, guid: 2f68f4be8ba574dc48de568fc4710fc3, type: 3}
+  - type: 2
+    displayName: Roast
+    cookTime: 12
+    price: 25
+    platePrefab: {fileID: 7381566162263725194, guid: 57c264a9e24d647fca553229fbd7ee9d, type: 3}
+    ingredientPrefab: {fileID: 3188958137588417373, guid: c86ddca25945d45e69f96026745085b6, type: 3}
+    icon: {fileID: 21300000, guid: bff53f917c8074f22a48a3d8d85757fd, type: 3}
+  eatSeconds: 5
+  paySeconds: 1
+  maxTipFraction: 0.3
+  orderTakenPatienceBonus: 0.1
+  spillChance: 0.18
+  cleanSpillSeconds: 2
+  spillNoticeDelay: 6
+  clearPlateSeconds: 1
+  takeOrderRange: 2.3
+  handInRange: 2.2
+  distractRange: 3
+  distractDuration: 5
+  distractCooldown: 15
+  ratFleeRadius: 3
+  firstRatDelay: 22
+  maxRats: 8
+  inspectorArrivalDelay: 6
+  customerPrefabs:
+  - {fileID: 948834556674746441, guid: 7799c3abd324745f5a2982e3845a0204, type: 3}
+  - {fileID: 2685613293656140916, guid: 0ad979b6d06f2428e857fb69d96ce802, type: 3}
+  - {fileID: 7061819577042336097, guid: 66ee7746b7f444f81b5356a2c9d06dd0, type: 3}
+  - {fileID: 3561379448297157983, guid: 78b1af18cc4fa49d29912f9720f0914b, type: 3}
+  - {fileID: 8880538209672669988, guid: afe94e6b7e4e441889947563866bed4c, type: 3}
+  - {fileID: 6296926516729674311, guid: f7c79bc9475044755b19c450f820bfc7, type: 3}
+  - {fileID: 5162227924476925116, guid: 35bc5795d88c746d19b86a398fd7443e, type: 3}
+  - {fileID: 8133387403741776470, guid: 92ca81515fb0948879f49ac0e32e8fad, type: 3}
+  - {fileID: 93057258890871271, guid: 63e7066b60c6b4fbda61ab69ddbc240f, type: 3}
+  ratPrefab: {fileID: 3554837211048573369, guid: 1dce2f121db3144519a0a4a1f6d29949, type: 3}
+  spillPrefab: {fileID: 1416382812759266466, guid: bd5e3b7ea41374bd6bfa4e72c0b8bf03, type: 3}
+  dirtyPlatePrefab: {fileID: 1381979859326825054, guid: 4e6d312fb90da4769b5b2b7cd1c0093e, type: 3}
